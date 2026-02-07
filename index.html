@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>🥗 مركز سها للرشاقة - طريقك للجمال 🥗</title>
+    <style>
+        :root { --main-green: #2ecc71; --soft-white: #f9fdfb; --dark-blue: #2c3e50; }
+        body { margin: 0; font-family: 'Cairo', sans-serif; background: var(--soft-white); color: var(--dark-blue); }
+        
+        /* هيدر يشجع على النشاط */
+        header { 
+            background: linear-gradient(rgba(46, 204, 113, 0.8), rgba(46, 204, 113, 0.8)), url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800');
+            background-size: cover; height: 350px; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; color: white; text-align: center;
+        }
+
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        
+        /* قسم النصائح الطويل */
+        .fitness-tips { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 40px; }
+        .tip-card { 
+            background: white; padding: 20px; border-radius: 15px; border-bottom: 5px solid var(--main-green);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s;
+        }
+        .tip-card:hover { transform: scale(1.03); }
+
+        .bmi-box { 
+            background: var(--main-green); color: white; padding: 40px; 
+            border-radius: 30px; margin: 50px 0; text-align: center;
+        }
+
+        .food-item { display: flex; align-items: center; background: white; margin: 10px 0; padding: 15px; border-radius: 10px; }
+        .emoji-circle { background: #e8faf0; width: 50px; height: 50px; border-radius: 50%; display: flex; items-center; justify-content: center; margin-left: 15px; font-size: 1.5em; }
+
+        footer { background: var(--dark-blue); color: white; padding: 40px; text-align: center; margin-top: 50px; }
+        .btn-health { background: white; color: var(--main-green); padding: 12px 30px; border-radius: 25px; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 رشاقة سها (Soha Fitness) 🌿</h1>
+    <p>استعدي للعيد بجسم صحي وروح متجددة مع سها محمد</p>
+</header>
+
+<div class="container">
+    <div class="bmi-box">
+        <h2>هل وزنك مثالي؟ 🤔</h2>
+        <p style="font-size: 1.2em;">وزنك 66 كيلو هو بداية رائعة! نحن هنا لنحول هذا الوزن إلى عضلات رشيقة وشكل متناسق قبل رمضان والعيد.</p>
+        <a href="#" class="btn-health">احسبي سعراتك الآن</a>
+    </div>
+
+    <h2 style="text-align: center; color: var(--main-green);">🥦 نظامك الغذائي المقترح 🥦</h2>
+    <div class="food-item"><div class="emoji-circle">🍳</div> <div><strong>الإفطار:</strong> بيض مسلوق مع شريحة توست أسمر وخضروات طازجة.</div></div>
+    <div class="food-item"><div class="emoji-circle">🍗</div> <div><strong>الغداء:</strong> صدر دجاج مشوي مع سلطة خضراء كبيرة و4 ملاعق أرز.</div></div>
+    <div class="food-item"><div class="emoji-circle">🍎</div> <div><strong>سناك:</strong> ثمرة فاكهة (تفاح أو برتقال) لتجديد الطاقة.</div></div>
+    <div class="food-item"><div class="emoji-circle">🥛</div> <div><strong>العشاء:</strong> كوب زبادي بالليمون أو قطعة جبن قريش.</div></div>
+
+    <div class="fitness-tips">
+        <div class="tip-card"><h3>💧 شرب الماء</h3><p>اشربي 3 لتر ماء يومياً لتنظيف جسمك وتحسين نضارة وجهك.</p></div>
+        <div class="tip-card"><h3>🏃‍♀️ الحركة بركة</h3><p>المشي لمدة 30 دقيقة يومياً يساعدك على حرق الدهون بفعالية.</p></div>
+        <div class="tip-card"><h3>😴 النوم الكافي</h3><p>النوم لمدة 8 ساعات يساعد جسمك على حرق السعرات وتنظيم الهرمونات.</p></div>
+    </div>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة © المبرمجة سها محمد ✨</p>
+    <p>صُمم هذا الموقع بكل حب لدعم رحلة التغيير نحو صيف 2027 🏠🚗</p>
+    <div style="font-size: 2em; margin-top: 15px;">🥑🍓🧘‍♀️🚴‍♀️👟</div>
+</footer>
+
+</body>
+</html>
